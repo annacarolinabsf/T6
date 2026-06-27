@@ -1,0 +1,2 @@
+Linha 6: identificador 'y' não declarado.
+Fim da compilacao

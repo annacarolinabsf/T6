@@ -1,0 +1,2 @@
+Linha 5: identificador 'x' já declarado.
+Fim da compilacao
