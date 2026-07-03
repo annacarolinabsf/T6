@@ -280,5 +280,4 @@ t6-compiladores/
 
 ## Vídeo demonstrativo
 
-<!-- Adicionar link do vídeo após gravação -->
-> Em breve.
+https://drive.google.com/file/d/1HvbPRyd9lwsmOUoMi0yFNNh-XjmngQpU/view?usp=sharing
